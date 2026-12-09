@@ -1,0 +1,4 @@
+interface:
+  display_name: "Myanmar Living Comic"
+  short_description: "Turn a Burmese book into a voiced comic and two videos"
+  default_prompt: "Use $myanmar-living-comic to adapt this EPUB through a complete comic book, consistent Howard voices, editable ChatCut timelines, and verified YouTube and TikTok MP4 files."
